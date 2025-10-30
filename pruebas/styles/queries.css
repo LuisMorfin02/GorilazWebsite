@@ -1,0 +1,12 @@
+/* TABLETS - MD - 1024px */
+@media (max-width:64rem) {
+  html {
+    font-size: 50%;
+  }
+}
+
+@media (max-width:48rem) {
+  html {
+    font-size: 37.5%;
+  }
+}

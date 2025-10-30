@@ -1,0 +1,97 @@
+.header {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 100;
+}
+
+  .left-section {
+    color: white;
+
+    margin: 1rem 0 1rem 8rem;
+
+    display: flex;
+    align-items:;
+  }
+    .txt-gorilaz-header {
+      font-family: var(--font-primary);
+      font-size: 5rem;
+      font-weight: 800;
+    }
+    .container-mma {
+      margin-left: 1rem;
+    }
+    .container-mma span {
+      font-family: var(--font-primary);
+      font-size: 3rem;
+      font-weight: 700;
+    }
+      .txt-m1 {
+
+      }
+      .txt-m2 {
+        color: rgb(163, 17, 17);
+      }
+      .txt-m3 {
+        color: green;
+      }
+
+.right-section {
+  color: white;
+  font-family: var(--font-primary);
+  font-size: 2rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+
+}
+  .logo-container {
+    background-color: rgb(41, 41, 41);
+    padding: 0 2.5rem;
+
+    display: flex;
+    align-items: center;
+  }
+    .logo-container img {
+      width: 6rem;
+    }
+  .campeones-container {
+    background-color: rgba(255, 0, 0, 0.425);
+    padding: 0 2.5rem;
+    display: flex;
+    align-items: center;
+  }
+    .txt-zona {
+      line-height: 2rem;
+      cursor: pointer;
+      text-align: center;
+      margin-right: 1rem;
+    }
+    .icon-medal {
+      width: 5rem;
+      fill: white;
+    }
+      .icon-medal:hover {
+        fill: gold;
+      }
+  .peleadores-container {
+    background-color: rgba(255, 0, 0, 0.521);
+    padding: 0 2.5rem;
+    display: flex;
+    align-items: center;
+  }
+    .peleadores-container a {
+      margin-right: 1rem;
+    }
+    .icon-gorila {
+      width: 5rem;
+      fill: white;
+    }
+      .icon-gorila:hover {
+        fill: black;
+      }

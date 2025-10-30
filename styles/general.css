@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Stick+No+Bills:wght@200..800&display=swap');
+
+/* reset completo */
+/* https://piccalil.li/blog/a-modern-css-reset/ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  all: unset;
+  display: inline;
+  cursor: pointer;
+}
+
+a:focus, a:active, a:visited {
+  outline: none;
+  text-decoration: none;
+}
+
+
+
+/* ------------------------------------------------------------------ */
+html {
+  /* 62.5% * 16px = 10px */
+  font-size: 62.5%;
+}
+
+:root {
+  /* colors */
+  --red: rgb(120, 33, 17);
+  --yellow: rgb(191, 148, 40);
+  
+  /* fonts */
+  --font-primary: "Stick No Bills", sans-serif;
+  --font-secundary: "Quicksand", sans-serif;
+
+  
+}
+
+body {
+  padding-top: 9.5rem;
+  background-color: rgb(36, 36, 36); 
+  /* height: 4000px; */
+}
+
+.background-img {
+  object-fit: cover;
+  position: fixed;
+  top:8rem;
+}
+
